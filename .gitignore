@@ -28,3 +28,4 @@ scripts/smee-channel-id.yaml
 
 # Local scratch (e.g. release samples fetch, operator overrides tmp)
 .tmp/
+
